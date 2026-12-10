@@ -1,0 +1,26 @@
+[
+  {
+    "studentId": "1796724368465",
+    "studentName": "Rahul Kumar",
+    "date": "2026-12-08",
+    "status": "Present",
+    "teacherId": "1796725057334",
+    "teacherName": "Rahul Sir"
+  },
+  {
+    "studentId": "1796724368465",
+    "studentName": "Rahul Kumar",
+    "date": "2026-12-09",
+    "status": "Absent",
+    "teacherId": "1796725057334",
+    "teacherName": "Rahul Sir"
+  },
+  {
+    "studentId": "1796724368465",
+    "studentName": "Rahul Kumar",
+    "date": "2026-12-10",
+    "status": "Present",
+    "teacherId": "1796725057334",
+    "teacherName": "Rahul Sir"
+  }
+]

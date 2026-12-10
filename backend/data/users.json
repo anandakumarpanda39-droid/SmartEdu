@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1796652402827",
+    "name": "Test User",
+    "email": "test@gmail.com",
+    "password": "$2b$10$xq8mMvTn45oKL2K/egJCMuOS1bkta/H9gzStbJYMa4raNmLGm/Ysi"
+  },
+  {
+    "id": "1796654209510",
+    "name": "Ananda kumar Panda",
+    "email": "anandakumarpanda39@gmail.com",
+    "password": "$2b$10$SfMRxgDU81F4B.lHkKXw8.VZ72PJKayeJkpqs0JmrORqW4fF0KwYO"
+  },
+  {
+    "id": "1796828885509",
+    "name": "krishna",
+    "email": "krishna@gmail.com",
+    "password": "$2b$10$3vkFj75iaDwl8EmMIEzqUu99.OhA5mTXcBYlOgXPK4F35UrJF8LDu"
+  }
+]

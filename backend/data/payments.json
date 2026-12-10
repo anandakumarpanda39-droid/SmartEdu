@@ -1,0 +1,12 @@
+[
+  {
+    "id": "1796824632273",
+    "studentId": "1796724368465",
+    "amount": 2000,
+    "paymentMethod": "Cash",
+    "paymentDate": "2026-12-09",
+    "note": "Cash payment received",
+    "recordedBy": "admin@smartedu.com",
+    "createdAt": "2026-12-09T13:57:12.273Z"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1796797281928SMS",
+    "studentId": "1796724368465",
+    "studentName": "Rahul Kumar",
+    "parentPhone": "7894485703",
+    "channel": "SMS",
+    "message": "Dear Parent, your child Rahul Kumar was marked ABSENT on 2026-12-09. - SmartEdu",
+    "status": "TEST MODE - Not Sent",
+    "teacherName": "Rahul Sir",
+    "date": "2026-12-09",
+    "createdAt": "2026-12-09T06:21:21.928Z"
+  },
+  {
+    "id": "1796797281928WhatsApp",
+    "studentId": "1796724368465",
+    "studentName": "Rahul Kumar",
+    "parentPhone": "7894485703",
+    "channel": "WhatsApp",
+    "message": "Dear Parent, your child Rahul Kumar was marked ABSENT on 2026-12-09. - SmartEdu",
+    "status": "TEST MODE - Not Sent",
+    "teacherName": "Rahul Sir",
+    "date": "2026-12-09",
+    "createdAt": "2026-12-09T06:21:21.928Z"
+  },
+  {
+    "id": "1796884824025SMS",
+    "studentId": "1796724368465",
+    "studentName": "Rahul Kumar",
+    "parentPhone": "7894485703",
+    "channel": "SMS",
+    "message": "Dear Parent, your child Rahul Kumar was marked ABSENT on 2026-12-09. - SmartEdu",
+    "status": "TEST MODE - Not Sent",
+    "teacherName": "Rahul Sir",
+    "date": "2026-12-09",
+    "createdAt": "2026-12-10T06:40:24.025Z"
+  },
+  {
+    "id": "1796884824025WhatsApp",
+    "studentId": "1796724368465",
+    "studentName": "Rahul Kumar",
+    "parentPhone": "7894485703",
+    "channel": "WhatsApp",
+    "message": "Dear Parent, your child Rahul Kumar was marked ABSENT on 2026-12-09. - SmartEdu",
+    "status": "TEST MODE - Not Sent",
+    "teacherName": "Rahul Sir",
+    "date": "2026-12-09",
+    "createdAt": "2026-12-10T06:40:24.025Z"
+  }
+]

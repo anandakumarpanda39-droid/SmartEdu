@@ -1,0 +1,30 @@
+[
+  {
+    "id": "1796724368465",
+    "name": "Rahul Kumar",
+    "email": "rahul@gmail.com",
+    "phone": "9876543210",
+    "parentPhone": "7894485703",
+    "course": "C Programming",
+    "address": "Bhubaneswar",
+    "createdAt": "2026-12-08T10:06:08.465Z"
+  },
+  {
+    "id": "1796885363318",
+    "name": "Ananda kumar Panda",
+    "email": "anandakumarpanda39@gmail.com",
+    "phone": "7894485704",
+    "course": "python programming",
+    "address": "Bhubanesware",
+    "createdAt": "2026-12-10T06:49:23.318Z"
+  },
+  {
+    "id": "1796892697937",
+    "name": "Krishna",
+    "email": "krishna@gmail.com",
+    "phone": "7894485708",
+    "course": "c program",
+    "address": "cuttack",
+    "createdAt": "2026-12-10T08:51:37.937Z"
+  }
+]
