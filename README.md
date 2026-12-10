@@ -1,5 +1,5 @@
 # SmartEdu – Student Management & Learning Platform
-
+🌐 **Live Website:** https://smartedu-frontend-e6dg.onrender.com
 **SmartEdu** is a web-based student management and learning platform designed to make educational activities easier for students, teachers, and administrators.
 
 ## 🚀 Features
