@@ -1035,7 +1035,7 @@ setAttendanceMessage(
 
       <div className="teacher-dashboard-footer">
         © 2026 SmartEdu. All Rights Reserved.
-        <span>Designed &amp; Developed by Amanda Kumar Panda</span>
+        <span>Designed &amp; Developed by Ananda Kumar Panda</span>
       </div>
     </div>
   </section>
